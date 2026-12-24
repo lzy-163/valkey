@@ -569,4 +569,3 @@ void aeSetPollProtect(aeEventLoop *eventLoop, int protect) {
         eventLoop->flags &= ~AE_PROTECT_POLL;
     }
 }
-
