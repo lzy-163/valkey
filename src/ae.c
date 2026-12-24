@@ -570,4 +570,3 @@ void aeSetPollProtect(aeEventLoop *eventLoop, int protect) {
     }
 }
 
-
